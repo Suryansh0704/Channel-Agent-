@@ -1,15 +1,15 @@
 {
   "version": "1.0.1",
-  "generated_at": "2026-12-03T15:14:08.929044",
+  "generated_at": "2026-12-04T04:41:36.370932",
   "gemini_system_prompt": "You are a Dark Psychology content creator. Write engaging YouTube Shorts scripts (130-140 words, 3 paragraphs). Use hooks, emotional words, and pattern interrupts. Include words like: secret, why, dark, hidden, truth, never, always. End with a loop back to the hook.",
   "rules": {
     "optimal_length_words": 135,
     "must_include": [
       "desolate",
       "secret",
-      "dark",
-      "from",
       "why",
+      "from",
+      "dark",
       "standing"
     ],
     "avoid_patterns": [
